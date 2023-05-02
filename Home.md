@@ -1,4 +1,4 @@
-Welcome to the cv19 wiki!
+Welcome to the quaboom wiki!
 
 For more information on the project,
 as well as information on how to contribute,
